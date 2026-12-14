@@ -21,10 +21,3 @@ A responsive front-end web application built with Next.js to streamline waiting 
 ### Prerequisites
 
 - **Node.js** (v18.17 or later, which includes **npm**)
-
-### Installation & Local Development
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/dmv-queue-manager.git](https://github.com/your-username/dmv-queue-manager.git)
-   cd dmv-queue-manager
